@@ -1,20 +1,29 @@
 {
     "name": "qPass catalog",
     "description": "qPass - the tools your account gives you, in QuPath",
-    "extensions": [{
-        "name": "qPass",
-        "description": "Sign in once: qPass installs in QuPath the tools your organization gives your account, shows what each one does, and keeps them up to date.",
-        "author": "Romain Tourte",
-        "homepage": "https://github.com/RomainTourte/qPass",
-        "starred": false,
-        "releases": [
-            {
-                "name": "v0.1.0",
-                "main_url": "https://github.com/RomainTourte/qPass/releases/download/v0.1.0/qpass.jar",
-                "version_range": {
-                    "min": "v0.6.0"
+    "extensions": [
+        {
+            "name": "qPass",
+            "description": "Sign in once: qPass installs in QuPath the tools your organization gives your account, shows what each one does, and keeps them up to date.",
+            "author": "Romain Tourte",
+            "homepage": "https://github.com/RomainTourte/qPass",
+            "starred": false,
+            "releases": [
+                {
+                    "name": "v0.1.1",
+                    "main_url": "https://github.com/RomainTourte/qPass/releases/download/v0.1.1/qpass.jar",
+                    "version_range": {
+                        "min": "v0.6.0"
+                    }
+                },
+                {
+                    "name": "v0.1.0",
+                    "main_url": "https://github.com/RomainTourte/qPass/releases/download/v0.1.0/qpass.jar",
+                    "version_range": {
+                        "min": "v0.6.0"
+                    }
                 }
-            }
-        ]
-    }]
+            ]
+        }
+    ]
 }
